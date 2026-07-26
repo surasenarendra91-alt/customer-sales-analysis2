@@ -1,0 +1,101 @@
+Date,Category,Price,UnitsSold,CustomerSegment
+2025-01-01,Clothing,47.76,9,Premium
+2025-01-04,Books,26.74,3,Standard
+2025-01-07,Home & Garden,130.55,9,Standard
+2025-01-10,Home & Garden,94.28,9,Standard
+2025-01-13,Electronics,389.93,7,Budget
+2025-01-16,Electronics,285.54,10,Premium
+2025-01-19,Electronics,160.65,4,Standard
+2025-01-22,Sports,107.73,6,Budget
+2025-01-25,Home & Garden,84.91,14,Premium
+2025-01-28,Home & Garden,148.34,13,Premium
+2025-01-31,Electronics,336.89,11,Standard
+2025-02-03,Books,18.84,8,Premium
+2025-02-06,Sports,116.01,7,Budget
+2025-02-09,Electronics,280.96,6,Budget
+2025-02-12,Electronics,311.65,10,Standard
+2025-02-15,Electronics,392.26,7,Budget
+2025-02-18,Clothing,55.58,5,Budget
+2025-02-21,Clothing,46.43,9,Premium
+2025-02-24,Clothing,43.99,10,Budget
+2025-02-27,Electronics,188.81,11,Standard
+2025-03-02,Home & Garden,117.22,9,Budget
+2025-03-05,Electronics,275.59,14,Budget
+2025-03-08,Electronics,270.75,7,Standard
+2025-03-11,Clothing,74.89,16,Premium
+2025-03-14,Clothing,60.23,9,Premium
+2025-03-17,Sports,129.25,11,Standard
+2025-03-20,Electronics,230.15,6,Budget
+2025-03-23,Clothing,108.96,13,Budget
+2025-03-26,Home & Garden,142.52,10,Premium
+2025-03-29,Electronics,185.71,5,Standard
+2025-04-01,Home & Garden,81.45,8,Standard
+2025-04-04,Electronics,286.19,5,Premium
+2025-04-07,Electronics,233.24,8,Premium
+2025-04-10,Books,30.36,8,Standard
+2025-04-13,Books,28.55,8,Budget
+2025-04-16,Sports,88.03,9,Standard
+2025-04-19,Clothing,44.76,5,Standard
+2025-04-22,Electronics,136.39,9,Standard
+2025-04-25,Home & Garden,103.93,9,Standard
+2025-04-28,Clothing,75.42,7,Budget
+2025-05-01,Electronics,266.06,7,Budget
+2025-05-04,Clothing,37.58,12,Standard
+2025-05-07,Electronics,262.99,8,Standard
+2025-05-10,Books,27.89,7,Standard
+2025-05-13,Electronics,183.71,7,Standard
+2025-05-16,Home & Garden,125.53,13,Premium
+2025-05-19,Clothing,61.05,8,Standard
+2025-05-22,Clothing,39.43,12,Standard
+2025-05-25,Clothing,66.44,12,Premium
+2025-05-28,Electronics,292.06,9,Standard
+2025-05-31,Books,33.12,8,Budget
+2025-06-03,Sports,118.45,10,Premium
+2025-06-06,Books,14.67,10,Premium
+2025-06-09,Sports,64.68,11,Standard
+2025-06-12,Home & Garden,138.54,14,Budget
+2025-06-15,Books,28.85,6,Premium
+2025-06-18,Electronics,288.63,10,Standard
+2025-06-21,Electronics,538.95,9,Budget
+2025-06-24,Electronics,292.82,8,Premium
+2025-06-27,Clothing,80.44,7,Standard
+2025-06-30,Clothing,77.17,6,Standard
+2025-07-03,Electronics,298.85,10,Standard
+2025-07-06,Sports,81.49,7,Standard
+2025-07-09,Clothing,73.66,5,Standard
+2025-07-12,Electronics,192.04,8,Premium
+2025-07-15,Clothing,55.74,7,Budget
+2025-07-18,Electronics,213.6,4,Standard
+2025-07-21,Sports,92.21,11,Premium
+2025-07-24,Electronics,423.6,12,Premium
+2025-07-27,Books,11.0,9,Standard
+2025-07-30,Sports,108.53,5,Standard
+2025-08-02,Electronics,129.05,6,Premium
+2025-08-05,Electronics,214.61,12,Standard
+2025-08-08,Sports,119.4,7,Premium
+2025-08-11,Home & Garden,122.31,10,Standard
+2025-08-14,Home & Garden,81.2,8,Premium
+2025-08-17,Sports,70.69,10,Standard
+2025-08-20,Electronics,300.97,8,Standard
+2025-08-23,Clothing,46.85,13,Budget
+2025-08-26,Electronics,266.23,12,Premium
+2025-08-29,Sports,91.23,8,Standard
+2025-09-01,Home & Garden,96.54,6,Premium
+2025-09-04,Clothing,98.59,8,Budget
+2025-09-07,Electronics,297.54,11,Budget
+2025-09-10,Clothing,23.55,11,Standard
+2025-09-13,Clothing,63.36,4,Standard
+2025-09-16,Home & Garden,96.18,12,Budget
+2025-09-19,Home & Garden,150.69,10,Standard
+2025-09-22,Sports,68.6,10,Standard
+2025-09-25,Clothing,57.93,10,Premium
+2025-09-28,Electronics,287.87,11,Premium
+2025-10-01,Home & Garden,151.17,7,Budget
+2025-10-04,Sports,57.59,11,Budget
+2025-10-07,Home & Garden,107.96,15,Standard
+2025-10-10,Sports,77.18,9,Standard
+2025-10-13,Clothing,48.24,12,Standard
+2025-10-16,Clothing,91.78,8,Standard
+2025-10-19,Clothing,67.29,6,Budget
+2025-10-22,Electronics,155.43,8,Budget
+2025-10-25,Electronics,318.84,10,Budget
